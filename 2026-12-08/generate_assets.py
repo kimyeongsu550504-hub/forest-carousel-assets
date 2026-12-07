@@ -12,12 +12,14 @@ def make(slug, cards, accent):
         dr.ellipse((820,55,1030,265),fill=(255,255,255))
         f1=ImageFont.truetype(FONT,64); f2=ImageFont.truetype(FONT,38); f3=ImageFont.truetype(FONT,28)
         def wrap(text,font,maxw):
-            lines=[]; cur=''
-            for ch in text:
-                if dr.textlength(cur+ch,font=font)>maxw and cur:
-                    lines.append(cur); cur=ch
-                else: cur+=ch
-            if cur: lines.append(cur)
+            lines=[]
+            for part in text.split('\n'):
+                cur=''
+                for ch in part:
+                    if dr.textlength(cur+ch,font=font)>maxw and cur:
+                        lines.append(cur); cur=ch
+                    else: cur+=ch
+                if cur: lines.append(cur)
             return lines
         y=330
         for line in wrap(headline,f1,880):
