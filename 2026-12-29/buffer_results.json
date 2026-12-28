@@ -1,0 +1,523 @@
+{
+  "organization": {
+    "id": "6a8c08ca041c7c1fdfd12825",
+    "name": "My Organization"
+  },
+  "channels": {
+    "threads": {
+      "id": "6ac8203a6a5c39ccb658c15d",
+      "name": "kys0409",
+      "displayName": "kys0409",
+      "service": "threads",
+      "isDisconnected": false
+    },
+    "instagram": {
+      "id": "6ac81f666a5c39ccb658bcb3",
+      "name": "kys0409",
+      "displayName": "kys0409",
+      "service": "instagram",
+      "isDisconnected": false
+    }
+  },
+  "results": [
+    {
+      "slug": "224534382260",
+      "kind": "threads",
+      "slot": 1,
+      "dueAt": "2026-12-29T23:10:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d413c76ae062ff2a43"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d413c76ae062ff2a43"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d413c76ae062ff2a43",
+        "dueAt": "2026-12-29T23:10:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "4~5세와 숲에서 소리를 관찰할 때는 정답을 맞히기보다 잠깐 멈춰 방향과 크기 변화를 들어봐. 소리를 따라가거나 생물·시설 가까이 갈 필요 없이, 지금 선 자리에서 시작하면 돼.",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224534382260",
+      "kind": "threads",
+      "slot": 2,
+      "dueAt": "2026-12-30T03:10:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d587798c4a5e5f27ef"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d587798c4a5e5f27ef"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d587798c4a5e5f27ef",
+        "dueAt": "2026-12-30T03:10:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "“소리를 잘 들으려면 가까이 가야 하나요?” 아니야. 보호자 곁의 안전한 자리에서 어느 쪽으로 들렸는지, 커졌는지 작아졌는지를 말해보면 충분해.",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224534382260",
+      "kind": "threads",
+      "slot": 3,
+      "dueAt": "2026-12-30T11:30:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d513c76ae062ff2a4c"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d513c76ae062ff2a4c"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d513c76ae062ff2a4c",
+        "dueAt": "2026-12-30T11:30:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "오늘 숲에서 잠깐 멈춰 아이와 귀 기울여봐. 들린 방향을 손가락으로 가리키고, 소리가 커졌는지 작아졌는지만 이야기해도 좋아. https://m.blog.naver.com/think-forest/224534382260",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224534382260",
+      "kind": "instagram",
+      "dueAt": "2026-12-30T11:30:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d6b998d6803b05e5d0"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d6b998d6803b05e5d0"
+      },
+      "channel": {
+        "id": "6ac81f666a5c39ccb658bcb3",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "instagram",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d6b998d6803b05e5d0",
+        "dueAt": "2026-12-30T11:30:00.000Z",
+        "channelId": "6ac81f666a5c39ccb658bcb3",
+        "channelService": "instagram",
+        "text": "숲에서 아이와 잠시 멈추면 “저 소리는 어디서 나지?” 하는 궁금증이 생겨요.\n\n4~5세와 하는 소리 관찰은 소리의 이름을 맞히는 시간이 아니에요. 지금 있는 자리에서 어느 쪽으로 들렸는지, 소리가 커졌는지 작아졌는지를 느끼고 말해보는 놀이예요.\n\n소리를 따라가거나 생물·시설 가까이 다가가지 않아도 괜찮아요. 보호자 곁의 안전한 자리에서 먼저 들어봐요.\n\n원문\nhttps://m.blog.naver.com/think-forest/224534382260",
+        "assets": [
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          }
+        ],
+        "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "post",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224533695890",
+      "kind": "threads",
+      "slot": 1,
+      "dueAt": "2026-12-29T23:10:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d7b998d6803b05e5d3"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d7b998d6803b05e5d3"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d7b998d6803b05e5d3",
+        "dueAt": "2026-12-29T23:10:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "숲에서 본 것을 오래 이야기하려면 기억만 붙잡기보다 같은 작은 구역을 같은 기호로 기록해봐. 다음에 다시 봤을 때 달라진 점뿐 아니라 그대로인 점도 비교할 수 있어.",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224533695890",
+      "kind": "threads",
+      "slot": 2,
+      "dueAt": "2026-12-30T03:10:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d713c76ae062ff2a65"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d713c76ae062ff2a65"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d713c76ae062ff2a65",
+        "dueAt": "2026-12-30T03:10:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "“기록을 글로 길게 써야 하나요?” 아니야. 아이들과 기호 범례를 하나 정하고, 안전한 작은 구역에서 보인 것을 표시하면 돼. 그림이나 기호도 관찰 기록이야.",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224533695890",
+      "kind": "threads",
+      "slot": 3,
+      "dueAt": "2026-12-30T11:30:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d86e77178542f774ac"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d86e77178542f774ac"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d86e77178542f774ac",
+        "dueAt": "2026-12-30T11:30:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "오늘 아이들과 한자리에 설 수 있는 작은 구역을 정해봐. 기호 하나를 함께 만들고, 보인 것을 표시한 뒤 다음 방문에 같은 자리에서 다시 비교해보자. https://m.blog.naver.com/think-forest/224533695890",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224533695890",
+      "kind": "instagram",
+      "dueAt": "2026-12-30T11:30:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d86e77178542f774ad"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d86e77178542f774ad"
+      },
+      "channel": {
+        "id": "6ac81f666a5c39ccb658bcb3",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "instagram",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d86e77178542f774ad",
+        "dueAt": "2026-12-30T11:30:00.000Z",
+        "channelId": "6ac81f666a5c39ccb658bcb3",
+        "channelService": "instagram",
+        "text": "숲에서 무엇을 봤는지 수업 뒤에도 이어서 이야기하려면, 기억만으로는 놓치는 장면이 생겨요.\n\n아이들과 한자리에 서서 볼 수 있는 작은 구역을 정하고, 기호 범례를 함께 만들어보세요. 첫 기록과 다음 기록을 나란히 놓으면 달라진 점뿐 아니라 그대로인 점도 비교할 수 있어요.\n\n기록은 길게 쓰지 않아도 돼요. 아이들이 알아볼 수 있는 기호 하나부터 시작해요.\n\n원문\nhttps://m.blog.naver.com/think-forest/224533695890",
+        "assets": [
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          }
+        ],
+        "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "post",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224533215411",
+      "kind": "threads",
+      "slot": 1,
+      "dueAt": "2026-12-29T23:10:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d91d477da4c74d057b"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d91d477da4c74d057b"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d91d477da4c74d057b",
+        "dueAt": "2026-12-29T23:10:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "숲교육포털의 ‘무료·영유아·봄·여름·가을’ 표기는 프로그램을 찾아보는 출발점이야. 하지만 이 정보만으로 우리 아이가 참여할 회차나 지금 신청 가능한지는 알 수 없어.",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224533215411",
+      "kind": "threads",
+      "slot": 2,
+      "dueAt": "2026-12-30T03:10:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9d9f01cea63a0b6ad7b"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9d9f01cea63a0b6ad7b"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9d9f01cea63a0b6ad7b",
+        "dueAt": "2026-12-30T03:10:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "“무료라고 적혀 있으면 바로 신청할 수 있나요?” 아니야. 참가비와 대상 범주를 보여주는 정보일 뿐이야. 회차 날짜, 모집 여부, 장소와 세부 조건은 상세 안내에서 다시 확인해봐.",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224533215411",
+      "kind": "threads",
+      "slot": 3,
+      "dueAt": "2026-12-30T11:30:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9da7cf40506c85a0bc4"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9da7cf40506c85a0bc4"
+      },
+      "channel": {
+        "id": "6ac8203a6a5c39ccb658c15d",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "threads",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9da7cf40506c85a0bc4",
+        "dueAt": "2026-12-30T11:30:00.000Z",
+        "channelId": "6ac8203a6a5c39ccb658c15d",
+        "channelService": "threads",
+        "text": "오늘 프로그램 하나를 골랐다면 이름만 보지 말고 회차 날짜, 모집 여부, 장소, 세부 연령을 차례로 확인해봐. 표기는 출발점, 결정은 상세 안내를 보고 해. https://m.blog.naver.com/think-forest/224533215411",
+        "assets": [],
+        "metadata": {
+          "__typename": "ThreadsPostMetadata"
+        }
+      },
+      "verified": true
+    },
+    {
+      "slug": "224533215411",
+      "kind": "instagram",
+      "dueAt": "2026-12-30T11:30:00.000Z",
+      "response": {
+        "data": {
+          "createPost": {
+            "post": {
+              "id": "6b32e9db87798c4a5e5f2848"
+            }
+          }
+        }
+      },
+      "post": {
+        "id": "6b32e9db87798c4a5e5f2848"
+      },
+      "channel": {
+        "id": "6ac81f666a5c39ccb658bcb3",
+        "name": "kys0409",
+        "displayName": "kys0409",
+        "service": "instagram",
+        "isDisconnected": false
+      },
+      "readback": {
+        "id": "6b32e9db87798c4a5e5f2848",
+        "dueAt": "2026-12-30T11:30:00.000Z",
+        "channelId": "6ac81f666a5c39ccb658bcb3",
+        "channelService": "instagram",
+        "text": "숲교육 프로그램을 찾을 때는 ‘무료’, ‘영유아’, ‘봄·여름·가을’ 같은 표시가 먼저 보여요.\n\n이 정보는 관심 프로그램을 좁혀보는 데 도움이 되지만, 특정 회차의 날짜나 지금 신청 가능한지는 알려주지 않아요. 참가비와 대상 범주를 본 뒤 회차 안내를 따로 확인해야 해요.\n\n신청 전에는 날짜, 모집 여부, 장소, 세부 연령을 차례로 살펴봐요.\n\n원문\nhttps://m.blog.naver.com/think-forest/224533215411",
+        "assets": [
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          },
+          {
+            "__typename": "ImageAsset"
+          }
+        ],
+        "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "post",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true
+        }
+      },
+      "verified": true
+    }
+  ],
+  "verifiedCount": 12
+}
